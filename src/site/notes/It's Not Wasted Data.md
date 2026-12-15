@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/it-s-not-wasted-data/","tags":["project/nb"],"noteIcon":"","updated":"2026-12-15T19:09:33.986+00:00","dg-note-properties":{"start":"2026-11-14","due":"2026-11-30","up":["[[Projects]]"],"tags":["project/nb"],"state":"producing","aliases":["A problem of scale","ai colours"],"tasknotes_manual_order":"tndgnaaaaaaa","modified":"2026-12-14T07:37:31.828+00:00"}}
+{"dg-publish":true,"permalink":"/it-s-not-wasted-data/","tags":["project/nb"],"noteIcon":"","updated":"2026-12-15T19:13:35.321+00:00","dg-note-properties":{"start":"2026-11-14","due":"2026-11-30","up":["[[Projects]]"],"tags":["project/nb"],"state":"producing","aliases":["A problem of scale","ai colours"],"tasknotes_manual_order":"tndgnaaaaaaa","modified":"2026-12-14T07:37:31.828+00:00"}}
 ---
 
 
@@ -207,7 +207,7 @@ If you would like 1:1 lessons on writing, programming, music, video editing or a
 
 Talk again soon.
 
- 
+# 
 - "much of what makes an experiment work never makes it into the scientific record." actual quote "_The existing scientific record is a lossy representation of reality,_" [transfyr](https://techstartups.com/2026/08/26/transfyr-launches-with-25m-in-funding-to-bring-physical-ai-to-scientific-labs/)
 - xkcd purity
 - Alan watts words vs symbols vs reality
