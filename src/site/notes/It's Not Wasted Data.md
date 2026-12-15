@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/it-s-not-wasted-data/","tags":["project/nb"],"noteIcon":"","updated":"2026-12-15T19:13:35.321+00:00","dg-note-properties":{"start":"2026-11-14","due":"2026-11-30","up":["[[Projects]]"],"tags":["project/nb"],"state":"producing","aliases":["A problem of scale","ai colours"],"tasknotes_manual_order":"tndgnaaaaaaa","modified":"2026-12-14T07:37:31.828+00:00"}}
+{"dg-publish":true,"permalink":"/it-s-not-wasted-data/","tags":["project/nb"],"noteIcon":"","updated":"2026-12-15T19:14:20.863+00:00","dg-note-properties":{"start":"2026-11-14","due":"2026-11-30","up":["[[Projects]]"],"tags":["project/nb"],"state":"producing","aliases":["A problem of scale","ai colours"],"tasknotes_manual_order":"tndgnaaaaaaa","modified":"2026-12-14T07:37:31.828+00:00"}}
 ---
 
 
@@ -196,9 +196,6 @@ Whereas your inexplicable human creativity has infinite potential.
 
 Don't let anyone tell you otherwise.
 
-## CODA
-- Lost Terminal features Seth, a real AI, bwim a fictional AI.
-
 ## THANK YOU
 
 Script, video, and music written and recorded by me, and the script is available to read on my website, namtao.com, and github.
@@ -207,56 +204,4 @@ If you would like 1:1 lessons on writing, programming, music, video editing or a
 
 Talk again soon.
 
-# 
-- "much of what makes an experiment work never makes it into the scientific record." actual quote "_The existing scientific record is a lossy representation of reality,_" [transfyr](https://techstartups.com/2026/08/26/transfyr-launches-with-25m-in-funding-to-bring-physical-ai-to-scientific-labs/)
-- xkcd purity
-- Alan watts words vs symbols vs reality
-
-# IT'S NOT WASTED DATA
-
----
-# Old Draft
-
-The Singularity may be as far off as it ever was, but you would not know it from the layoffs, or the headlines, or the headlines about the layoffs.
-How do we navigate this world when your boss is asking you to do 10x the work, and doesn't see what you do: 10x reduced quality.
-
-- MATERIALS + LABOUR = GOODS
-
-Imagine you run a factory that makes widgets. There are conveyor belts between the machines and eventually raw materials are made into finished products.
-
-If you speed up the production on ONE of those machines, your factory don't magically make more widgets, right?
-You just end up with a pile of half-made stuff AFTER the machine you made faster, you're still limited by the slowest machines in this process.
-
-Actually, it might make it WORSE, right? as your pile of unfinished parts overflows the hopper and starts scattering them on the floor - we can only have so much stuff in our factory, ideally we're selling widgets, not storing them.
-
-This happens in software as ai generates massive volumes of code for review, it piles up in pull requests, waiting for the now-overworked seniors engineers to sign off on.
-
-- THEY'VE OPTIMISED THE EASY PART
-
-Writing code was never the problem.
-Understanding the customer, reviewing written code, reducing redundancy and increasing efficiency always was.
-
-How do you feel when using chatbots?
-- When speaking to 'customer service'?
-- When generating images of people who don't exist?
-- Or when using code generators like Claude Code?
-
-# Old Script
-
-## AI IS EVERYWHERE AND INFECTING EVERYTHING
- ---
-## HUMANS ARE MARVELLOUS
- ---
-## BUT DO WE LEARN JUST LIKE AI?
- ---
- ---
-## THE DATASET IS VASTLY DIFFERENT
- ---
-## THEY'LL JUST THROW COMPUTATION AT IT
- ---
-## BUT THE WORLD IS ALMOST INFINITELY COMPLEX
-
-- cant see colours
-    - https://en.wikipedia.org/wiki/List_of_colors:_A%E2%80%93F
-    - 2369 pantone colours
-## AI CAN'T EVER LEARN LIKE WE DO
+ 
