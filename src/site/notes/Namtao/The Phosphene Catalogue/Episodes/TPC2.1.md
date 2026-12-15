@@ -14,7 +14,7 @@ _We see light where others see only darkness._
 My name is Jude Francis-Sharp, and it is an honour, reader, to return to the position of Curator of the Collection.
 
 Long-time subscribers may know me already from my previous work at The Catalogue, or perhaps my latest exhibition in my small Whitechapel gallery in [[Namtao/The Phosphene Catalogue/Codex/Mulberry Street Gallery\|Mulberry St]].
-I studied in Paris at the [[Académie De La Grande Chaumière\|Académie De La Grande Chaumière]], lower campus. Where, in addition to my own weekly subscription to The Catalogue, I often whiled away the time between my studies browsing the archive of previous issues, dating back as far as the turn of the century.
+I studied in Paris at the [[Namtao/The Phosphene Catalogue/Episodes/Académie De La Grande Chaumière\|Académie De La Grande Chaumière]], lower campus. Where, in addition to my own weekly subscription to The Catalogue, I often whiled away the time between my studies browsing the archive of previous issues, dating back as far as the turn of the century.
 
 I must thank and congratulate my colleague, and the Catalogue's resident historian, [[Namtao/The Phosphene Catalogue/Codex/Warrick Blackwood\|Warrick Blackwood]] for his work during my absence. I read each issue of The Catalogue with great interest and amusement during my recent time away "studying" in Edinburgh.
 

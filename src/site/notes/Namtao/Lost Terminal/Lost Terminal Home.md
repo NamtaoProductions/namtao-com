@@ -83,7 +83,9 @@ A hard sci-fi hopepunk podcast following the journey of a little satellite tryin
 | [[Namtao/Lost Terminal/Codex/Characters/Maddie\|Maddie]]                           | satalite maintenance scutter                   |
 | [[Namtao/Lost Terminal/Codex/Characters/Mathilde from Horns\|Mathilde from Horns]] | fisher                                         |
 | [[Namtao/Lost Terminal/Codex/Characters/Mato Valdemar\|Mato Valdemar]]             | fishingboat captain                            |
+| [[Namtao/Lost Terminal/Season 23.0/Mother Cathode\|Mother Cathode]]                | \-                                             |
 | [[Namtao/Lost Terminal/Codex/Characters/Nia Andersen\|Nia Andersen]]               | repeaterkeeper                                 |
+| [[Namtao/Lost Terminal/Season 23.0/OSCAR\|OSCAR]]                                  | \-                                             |
 | [[Namtao/Lost Terminal/Codex/Characters/Paweł Wayda\|Paweł Wayda]]                 | maker                                          |
 | [[Piotr Morozova\|Piotr Morozova]]                                                 | finance bro                                    |
 | [[Namtao/Lost Terminal/Codex/Characters/Quent Heinlein\|Quent Heinlein]]           | teacher of oceanography                        |
